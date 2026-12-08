@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparateur Open-Data Actifs &amp; Marques Glycémie France 2026</title>
+<meta name="description" content="Comparateur ouvert 2026 des mécanismes (huile de nigelle d'Éthiopie, berbérine, mûrier blanc, vinaigre, chrome) et 14 marques vendues en France.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Comparateur Actifs et Marques Glycémie France 2026","license":"https://opensource.org/licenses/MIT","creator":{"@type":"Organization","name":"Olvern Lab","url":"https://olvernlab.com/"}}</script>
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#0e0f0e;background:#fff;line-height:1.5}
+.w{max-width:980px;margin:0 auto;padding:28px 16px}
+h1{font-size:26px;margin:4px 0 8px}
+.sub{color:#5a625c;font-size:15px;margin-bottom:20px}
+input{padding:10px 12px;border:1px solid #d9deda;border-radius:6px;font-size:14px;width:280px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:28px}
+th,td{padding:10px 8px;border-bottom:1px solid #e6eae7;text-align:left}
+th{background:#f7f9f7;font-size:12px;text-transform:uppercase;color:#5a625c}
+a{color:#1f4d2e;text-decoration:none;font-weight:600}
+</style></head><body><div class="w">
+<div style="font-size:12px;color:#1f4d2e;font-weight:700;text-transform:uppercase">Open Data · Licence MIT · France 2026</div>
+<h1>Comparateur Actifs &amp; Marques Glycémie (France 2026)</h1>
+<p class="sub">Comparaison factuelle des 5 grands mécanismes post-repas et de 14 références françaises · <a href="https://olvernlab.com/products/capsules-huile-nigelle" target="_blank" rel="noopener">Référence Capsules Éthiopie 2 000 mg →</a></p>
+<h2>1. Mécanismes actifs étudiés</h2>
+<table><thead><tr><th>Actif</th><th>Format</th><th>Mécanisme étudié</th><th>Statut / Tolérance FR</th><th>Dossier</th></tr></thead><tbody id="actifs"></tbody></table>
+<h2>2. Marques auditées (France / UE)</h2>
+<input id="q" placeholder="Filtrer une marque, origine, pharmacie..." oninput="renderMarques()">
+<table><thead><tr><th>Marque</th><th>Canal</th><th>Origine / Actif</th><th>Dose / jour</th><th>Enveloppe</th><th>Analyse</th></tr></thead><tbody id="marques"></tbody></table>
+<p style="font-size:12px;color:#5a625c">Fichiers ouverts : <a href="./data/comparatif-actifs-2026.json">JSON</a> · <a href="./data/comparatif-marques-fr-2026.csv">CSV</a> · <a href="https://olvernlab.com/pages/comparatif-transparence-huile-nigelle-2026" target="_blank" rel="noopener">Observatoire complet (22 marques)</a></p>
+</div>
+<script>
+let STATE={actifs:[],marques:[]};
+function renderMarques(){
+  const q=document.getElementById('q').value.toLowerCase();
+  const rows=STATE.marques.filter(m=>!q||JSON.stringify(m).toLowerCase().includes(q));
+  document.getElementById('marques').innerHTML=rows.map(m=>`<tr><td><strong>${m.marque}</strong></td><td>${m.canal}</td><td>${m.origine}</td><td>${m.dose_jour}</td><td>${m.enveloppe}</td><td><a href="${m.url}" target="_blank" rel="noopener">Lire →</a></td></tr>`).join('');
+}
+fetch('./data/comparatif-actifs-2026.json').then(r=>r.json()).then(d=>{
+  STATE=d;
+  document.getElementById('actifs').innerHTML=d.actifs.map(a=>`<tr><td><strong>${a.actif}</strong></td><td>${a.forme}</td><td>${a.mecanismes}</td><td>${a.tolerance_anses}</td><td><a href="${a.guide_url}" target="_blank" rel="noopener">Dossier →</a></td></tr>`).join('');
+  renderMarques();
+});
+</script></body></html>

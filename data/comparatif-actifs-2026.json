@@ -1,0 +1,169 @@
+{
+  "updated": "2026-12-08",
+  "source": "https://olvernlab.com/pages/comparatif-transparence-huile-nigelle-2026",
+  "actifs": [
+    {
+      "actif": "Huile de nigelle d'Éthiopie (Nigella sativa)",
+      "forme": "Capsules molles végétales 2 000 mg/j",
+      "mecanismes": "Thymoquinone étudiée sur AMPK / GLUT4 & alpha-glucosidase",
+      "tolerance_anses": "Bonne prise au repas ; zéro sucre ajouté, sans gélatine animale",
+      "guide_url": "https://olvernlab.com/blogs/guides/mecanisme-thymoquinone-glycemie-apres-repas"
+    },
+    {
+      "actif": "Berbérine HCl",
+      "forme": "Gélules sèches 1 000 à 1 500 mg/j",
+      "mecanismes": "Activation AMPK étudiée",
+      "tolerance_anses": "Avis ANSES France (précautions, interactions, confort digestif parfois délicat)",
+      "guide_url": "https://olvernlab.com/blogs/guides/nigelle-vs-berberine-vs-murier-blanc-mecanismes"
+    },
+    {
+      "actif": "Extrait de mûrier blanc (DNJ)",
+      "forme": "Gélules ou comprimés avant repas",
+      "mecanismes": "Inhibition partielle alpha-glucosidase",
+      "tolerance_anses": "Action ponctuelle sur les glucides, souvent mélangé à du chrome",
+      "guide_url": "https://olvernlab.com/blogs/guides/anti-spike-glucose-goddess-avis-alternative-2026"
+    },
+    {
+      "actif": "Vinaigre de cidre (acide acétique)",
+      "forme": "Liquide dilué ou gélules sèches",
+      "mecanismes": "Ralentissement vidange gastrique & absorption amidon",
+      "tolerance_anses": "Acidité gastrique et émail dentaire sous forme liquide pure",
+      "guide_url": "https://olvernlab.com/blogs/guides/archie-gelules-glycemie-avis-comparatif"
+    },
+    {
+      "actif": "Chrome + Cannelle de Ceylan",
+      "forme": "Comprimés ou gélules multi-actifs",
+      "mecanismes": "Oligo-élément métabolisme normal des macronutriments",
+      "tolerance_anses": "Doses souvent fragmentées en complexes pharmacie",
+      "guide_url": "https://olvernlab.com/blogs/guides/pileje-glycemie-avis-comparatif"
+    }
+  ],
+  "marques": [
+    {
+      "marque": "Olvern Lab",
+      "canal": "Direct labo FR",
+      "origine": "Éthiopie (Habachiya)",
+      "dose_jour": "2 000 mg (2 capsules)",
+      "enveloppe": "Végétale sans gélatine",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/products/capsules-huile-nigelle"
+    },
+    {
+      "marque": "Amoseeds",
+      "canal": "D2C / Bio",
+      "origine": "Égypte",
+      "dose_jour": "1 500–2 000 mg",
+      "enveloppe": "Végétale",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/amoseeds-huile-nigelle-avis-comparatif"
+    },
+    {
+      "marque": "Nutrimea",
+      "canal": "D2C / Amazon",
+      "origine": "Variable selon lot",
+      "dose_jour": "1 000–1 500 mg",
+      "enveloppe": "Vérifier référence",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/nutrimea-huile-nigelle-avis-comparatif"
+    },
+    {
+      "marque": "Nat & Form",
+      "canal": "Pharmacie",
+      "origine": "Standard",
+      "dose_jour": "1 000–1 500 mg",
+      "enveloppe": "Gélatine/poisson selon boîte",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/nat-et-form-huile-nigelle-avis-comparatif"
+    },
+    {
+      "marque": "Onatera",
+      "canal": "E-shop bio",
+      "origine": "Égypte / standard",
+      "dose_jour": "1 500 mg",
+      "enveloppe": "Végétale selon lot",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/onatera-huile-nigelle-avis-comparatif"
+    },
+    {
+      "marque": "Sunday Natural",
+      "canal": "D2C DE/FR",
+      "origine": "Égypte / Éthiopie selon réf",
+      "dose_jour": "1 000–2 000 mg",
+      "enveloppe": "Tapioca végétal",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/sunday-natural-huile-nigelle-avis-comparatif"
+    },
+    {
+      "marque": "Dieti Natura",
+      "canal": "E-shop discount",
+      "origine": "Standard",
+      "dose_jour": "500 mg/unité",
+      "enveloppe": "Gélatine fréquente",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/dieti-natura-huile-nigelle-avis-comparatif"
+    },
+    {
+      "marque": "Fleurance Nature",
+      "canal": "Pharmacie / VPC",
+      "origine": "Bio multi-origines",
+      "dose_jour": "1 000–1 500 mg",
+      "enveloppe": "Vérifier référence",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/fleurance-nature-huile-nigelle-avis-comparatif"
+    },
+    {
+      "marque": "Arkopharma",
+      "canal": "Pharmacie",
+      "origine": "Standard Europe",
+      "dose_jour": "500 mg ou poudre",
+      "enveloppe": "Végétale / molle",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/arkopharma-huile-nigelle-avis-comparatif"
+    },
+    {
+      "marque": "Superdiet",
+      "canal": "Parapharmacie",
+      "origine": "Bio standard",
+      "dose_jour": "500 mg/capsule",
+      "enveloppe": "Gélatine selon lot",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/superdiet-huile-nigelle-avis-comparatif"
+    },
+    {
+      "marque": "Biocyte",
+      "canal": "Pharmacie",
+      "origine": "Complexe extraits",
+      "dose_jour": "Chrome / Mûrier",
+      "enveloppe": "Gélule sèche",
+      "sucre": "Excipients",
+      "url": "https://olvernlab.com/blogs/guides/biocyte-glycemie-avis-comparatif"
+    },
+    {
+      "marque": "NHCO Nutrition",
+      "canal": "Pharmacie",
+      "origine": "Complexe labo",
+      "dose_jour": "2–4 gélules/j",
+      "enveloppe": "HPMC",
+      "sucre": "Excipients",
+      "url": "https://olvernlab.com/blogs/guides/nhco-glycemie-avis-comparatif"
+    },
+    {
+      "marque": "PiLeJe",
+      "canal": "Officine FR",
+      "origine": "Extraits standardisés",
+      "dose_jour": "Cannelle / Chrome",
+      "enveloppe": "Comprimé / gélule",
+      "sucre": "Excipients",
+      "url": "https://olvernlab.com/blogs/guides/pileje-glycemie-avis-comparatif"
+    },
+    {
+      "marque": "Anti-Spike",
+      "canal": "D2C international",
+      "origine": "Mûrier + citron + cannelle",
+      "dose_jour": "2 gélules avant repas",
+      "enveloppe": "Végétale",
+      "sucre": "0 g",
+      "url": "https://olvernlab.com/blogs/guides/anti-spike-glucose-goddess-avis-alternative-2026"
+    }
+  ]
+}
